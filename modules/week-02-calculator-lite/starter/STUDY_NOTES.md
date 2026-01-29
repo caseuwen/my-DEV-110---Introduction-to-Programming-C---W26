@@ -5,6 +5,7 @@
 ## Understanding Data Types
 
 **What are the four data types you used in this assignment?**
+
 [List each data type (string, bool, int, double) and explain what kind of data each one stores]
 
 Answer:

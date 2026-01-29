@@ -15,7 +15,7 @@ public class Program
         int successCount = 0;
         // TODO: Ask for user's name (string) and greet them
         // Example: "Enter your name: " then "Hello, [name]!"
-        Console.WriteLine("Enter Your Name: ");
+        Console.WriteLine("Enter Your Name:  ");
         user = Console.ReadLine();
         Console.WriteLine($"Hello, {user}!");
 
