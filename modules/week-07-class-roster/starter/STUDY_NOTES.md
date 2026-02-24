@@ -48,13 +48,13 @@ Answer:
 The for loop felt most natural because it gives full control over indexes, which is especially useful when working with arrays and the count variable.
 ## Time Spent
 
-**Total time:** 4 hours
+**Total time:** 4.5 hours
 
 **Breakdown:**
 
 - Planning the arrays/menu: [0.5 hours]
 - Input validation: [0.5 hours]
-- Add + print roster features: [1 hours]
+- Add + print roster features: [1.5 hours]
 - Sorting feature: [1 hours]
 - Testing and debugging: [0.5 hours]
 - Writing documentation: [0.5 hours]
