@@ -10,6 +10,8 @@
 - Represents a Mad Libs story template with prompts and story text.
 - */
 
+using System;
+
 namespace MadLibs;
 
 public class StoryTemplate
@@ -34,7 +36,20 @@ public class StoryTemplate
     // - Return the formatted story
     public string GenerateStory(string[] words)
     {
-        throw new NotImplementedException();
+        if (words == null)
+        {
+            throw new ArgumentNullException(nameof(words));
+        }
+
+        if (words.Length != Prompts.Length)
+        {
+            throw new ArgumentException(
+                $"Expected {Prompts.Length} words but received {words.Length}.",
+                nameof(words)
+            );
+        }
+
+        return FormatStory(words);
     }
 
     // TODO 2: Implement FormatStory method (private helper)
@@ -44,6 +59,13 @@ public class StoryTemplate
     // - Return the formatted story
     private string FormatStory(string[] words)
     {
-        throw new NotImplementedException();
+        object[] args = new object[words.Length];
+
+        for (int i = 0; i < words.Length; i++)
+        {
+            args[i] = words[i];
+        }
+
+        return string.Format(TemplateText, args);
     }
 }

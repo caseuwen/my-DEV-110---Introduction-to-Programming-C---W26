@@ -9,12 +9,12 @@
 - What does this program do?:
 - Provides a global logging utility for debugging and informational messages.
 - */
-
+using System;
 using System.Text.Json;
 
 namespace MadLibs;
 
-internal static class Logger
+public static class Logger
 {
     /// <summary>
     /// Logs an informational message in yellow text.
